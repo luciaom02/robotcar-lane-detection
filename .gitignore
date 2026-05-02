@@ -1,0 +1,13 @@
+# Ignorar la carpeta del dataset y las imágenes
+dataset/
+*.png
+*.jpg
+*.mp4
+*.jpeg
+*.zip
+*.tar
+*.tar.gz
+*.rar
+
+# Ignorar archivos temporales de Python
+__pycache__/
